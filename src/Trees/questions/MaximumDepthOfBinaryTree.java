@@ -31,4 +31,19 @@ public class MaximumDepthOfBinaryTree {
     //     }
     //     return (levels+1);
     // }
+
+
+
+//    public int maxDepth(TreeNode root) {
+//        // This is using postOrderTraversal(DFS)
+//        if(root == null){
+//            return 0;
+//        }
+//        // first calculate height of left tree
+//        int leftHeight = maxDepth(root.left) ;
+//        // Then calculate height of right tree
+//        int rightHeight = maxDepth(root.right);
+//        // the total height is 1 + max(leftTreeHeight, rightTreeHeight)
+//        return (1 + Math.max(leftHeight, rightHeight));
+//    }
 }
