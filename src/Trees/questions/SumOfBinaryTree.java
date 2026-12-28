@@ -37,4 +37,15 @@ public class SumOfBinaryTree {
     // }
     // return result;
 //        }
+
+
+    // Using Recursion
+    //    static int sumBT(Node root) {
+//    if(root== null){
+//        return 0;
+//    }
+//    int leftTreeValue = sumBT(root.left) ;
+//    int rightTreeValue = sumBT(root.right) ;
+//        return (root.data + leftTreeValue + rightTreeValue);
+//        }
 }
