@@ -19,4 +19,22 @@ public class SumOfBinaryTree {
         // }
         // return result;
 //        }
+
+    //    static int sumBT(Node root) {
+    // // Now we will use BFS
+    // Queue<Node> queue = new LinkedList<>();
+    // queue.offer(root);
+    // int result = 0;
+    // while(!queue.isEmpty()){
+    //     Node node = queue.poll();
+    //     result+=node.data;
+    //     if(node.left != null){
+    //         queue.offer(node.left);
+    //     }
+    //     if(node.right != null){
+    //         queue.offer(node.right);
+    //     }
+    // }
+    // return result;
+//        }
 }
